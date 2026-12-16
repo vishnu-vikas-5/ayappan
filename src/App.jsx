@@ -58,7 +58,7 @@ export default function App() {
               <h2 className="detail-card__label">நிகழ்விடம்</h2>
               <p className="detail-card__value">தேவநாயகி இண்டஸ்டிரீஸ்</p>
               <p className="detail-card__sub">
-                எண் : 3/369/G1, காளப்பட்டி மெயின் ரோடு, மேற்கு அரசூர், கோவை - 407
+                எண் : 3/369/G1, காளப்பட்டி மெயின் ரோடு, மேற்கு அரசூர், கோவை - 641407
               </p>
               <div className="detail-card__actions">
                 <a

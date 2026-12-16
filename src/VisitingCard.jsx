@@ -20,7 +20,7 @@ const CARD = {
   phoneDisplay: '98422 06689',
   phoneRaw: '+919842206689',
   addressTamil:
-    'தேவநாயகி இண்டஸ்டிரீஸ், எண் : 3/369/G1, காளப்பட்டி மெயின் ரோடு, மேற்கு அரசூர், கோவை - 407',
+    'தேவநாயகி இண்டஸ்டிரீஸ், எண் : 3/369/G1, காளப்பட்டி மெயின் ரோடு, மேற்கு அரசூர், கோவை - 641407',
   address:
     'Devanayagi Industries, No. 3/369/G1, Kalapatti Main Road, West Arasur, Coimbatore, Tamil Nadu 641407',
   mapsUrl: 'https://maps.app.goo.gl/thYCbNYQY9gMFovx5',

@@ -132,18 +132,6 @@
   text-shadow: 0 1px 0 rgba(255, 251, 235, 0.9);
 }
 
-.page__lead {
-  margin: 0;
-  font-size: clamp(13.5px, 1.5vw, 15px);
-  line-height: 1.68;
-  color: #4a2819;
-  max-width: 54ch;
-}
-
-.page__lead strong {
-  color: #7c1d18;
-}
-
 .page__main {
   width: 100%;
   display: flex;

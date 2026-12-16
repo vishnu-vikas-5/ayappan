@@ -29,11 +29,7 @@ export default function App() {
             </div>
 
             <p className="page__mantra">சுவாமியே சரணம் ஐயப்பா !!</p>
-            <h1 className="page__title">ஸ்ரீ ஐயப்பன் பூஜை அழைப்பிதழ்</h1>
-            <p className="page__lead">
-              குருசாமி திரு. <strong>TVS மணிகுருசாமி</strong> தலைமையில் நடைபெறும் புனித ஐயப்பன்
-              பூஜையில் பக்தர்கள் அனைவரும் கலந்து கொண்டு சுவாமி அருள் பெற அன்புடன் அழைக்கிறோம்.
-            </p>
+            <h1 className="page__title">ஸ்ரீ ஐயப்பன் பூஜை</h1>
           </header>
 
           <main className="page__main">

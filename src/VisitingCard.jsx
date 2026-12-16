@@ -12,7 +12,7 @@ const CARD = {
   title: 'ஐயப்பன் பூஜை',
   name: 'TVS மணிகுருசாமி',
   gurusamyLabel: 'குருசாமி',
-  company: 'தேவநாயகி இண்டஸ்டிரீஸ்',
+  company: 'ஸ்ரீ தேவநாயகி இன்ஜினியரிங்',
   date: '19-12-2026',
   day: 'சனிக்கிழமை',
   time: 'மாலை 6.00 மணி',
@@ -20,9 +20,9 @@ const CARD = {
   phoneDisplay: '98422 06689',
   phoneRaw: '+919842206689',
   addressTamil:
-    'தேவநாயகி இண்டஸ்டிரீஸ், எண் : 3/369/G1, காளப்பட்டி மெயின் ரோடு, மேற்கு அரசூர், கோவை - 641407',
+    'ஸ்ரீ தேவநாயகி இன்ஜினியரிங், எண் : 3/369/G1, காளப்பட்டி மெயின் ரோடு, மேற்கு அரசூர், கோவை - 641407',
   address:
-    'Devanayagi Industries, No. 3/369/G1, Kalapatti Main Road, West Arasur, Coimbatore, Tamil Nadu 641407',
+    'Sri Devanayagi Engineering, No. 3/369/G1, Kalapatti Main Road, West Arasur, Coimbatore, Tamil Nadu 641407',
   mapsUrl: 'https://maps.app.goo.gl/thYCbNYQY9gMFovx5',
   photo: ayyappanCardBg,
   portrait: ayyappanPortrait,
